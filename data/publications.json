@@ -1,0 +1,216 @@
+[
+  {
+    "title": "Battery-Free Wireless Imaging of Underwater Environments",
+    "authors": "Sayed Saad Afzal, Waleed Akbar, Osvy Rodriguez, Mario Doumet, Unsoo Ha, Reza Ghaffarivardavagh, and Fadel Adib",
+    "venue": "Nature Communications",
+    "year": 2022,
+    "topic": "Underwater Sensing",
+    "links": {
+      "paper": "#",
+      "video": "#"
+    }
+  },
+  {
+    "title": "Wireless, Batteryless, and Secure Implantable System-on-a-Chip for 1.37mmHg Strain Sensing with Bandwidth Reconfigurability for Cross-Tissue Adaptation",
+    "authors": "Mohamed Abdelhamid, Unsoo Ha, Utsav Banerjee, Fadel Adib, and Anantha Chandrakasan",
+    "venue": "IEEE CICC",
+    "year": 2022,
+    "topic": "Implantable Sensing",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "WiStress: Contactless Stress Monitoring Using Wireless Signals",
+    "authors": "Unsoo Ha, Sohrab Madani, Fadel Adib",
+    "venue": "ACM IMWUT / UbiComp",
+    "year": 2021,
+    "topic": "Vital Sensing",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "Contactless Seismocardiography via Deep Learning Radars",
+    "authors": "Unsoo Ha, Salah Assana, Fadel Adib",
+    "venue": "ACM MobiCom",
+    "year": 2020,
+    "topic": "Vital Sensing",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "Sensing Food and Liquid Sensing in Practical Environments Using RFIDs",
+    "authors": "Unsoo Ha, Junshan Leng, Alaa Khaddaj, Fadel Adib",
+    "venue": "USENIX NSDI",
+    "year": 2020,
+    "topic": "Food & Liquid Safety",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "Learning Food Quality and Safety from Wireless Stickers",
+    "authors": "Unsoo Ha, Yunfei Ma, Zexuan Zhong, Tzu-Ming Hsu, Fadel Adib",
+    "venue": "ACM HotNets",
+    "year": 2018,
+    "topic": "Food & Liquid Safety",
+    "links": {
+      "paper": "#",
+      "media": "#"
+    },
+    "note": "Featured on CBS This Morning"
+  },
+  {
+    "title": "A 0.8V 82.9\u00b5W In-Ear BCI Controller IC With 8.8 PEF EEG Instrumentation Amplifier and Wireless BAN Transceiver",
+    "authors": "Jaehyuk Lee, Kyoung-Rog Lee, Unsoo Ha, Ji-Hoon Kim, Kwonjoon Lee, Surin Gweon, Jaeeun Jang, Hoi-Jun Yoo",
+    "venue": "IEEE JSSC",
+    "year": 2019,
+    "topic": "Brain Monitoring",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "A 0.8V 82.9\u00b5W In-Ear BCI Controller System With 8.8 PEF EEG Instrumentation Amplifier and Wireless BAN Transceiver",
+    "authors": "Jaehyuk Lee, Kyoung-Rog Lee, Unsoo Ha, Ji-Hoon Kim, Kwonjoon Lee, Surin Gweon, Jaeeun Jang, Hoi-Jun Yoo",
+    "venue": "IEEE SoVC",
+    "year": 2018,
+    "topic": "Brain Monitoring",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "An EEG-NIRS Multimodal SoC for Accurate Anesthesia Depth Monitoring",
+    "authors": "Unsoo Ha, Jaehyuk Lee, Minseo Kim, Taehwan Roh, Sangsik Choi, Hoi-Jun Yoo",
+    "venue": "IEEE JSSC",
+    "year": 2018,
+    "topic": "Brain Monitoring",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "A 25.2mW EEG-NIRS Multimodal SoC for Accurate Anesthesia Depth Monitoring",
+    "authors": "Unsoo Ha, Jaehyuk Lee, Jihee Lee, Kwantae Kim, Minseo Kim, Taehwan Roh, Sangsik Choi, Hoi-Jun Yoo",
+    "venue": "IEEE ISSCC",
+    "year": 2017,
+    "topic": "Brain Monitoring",
+    "links": {
+      "paper": "#"
+    },
+    "note": "Session Highlighted Paper"
+  },
+  {
+    "title": "A Wearable EEG-HEG-HRV Multimodal System with Simultaneous Monitoring of tES for Mental Health Management",
+    "authors": "Unsoo Ha, Yongsu Lee, Hyunki Kim, Taehwan Roh, Joonsung Bae, Changhyeon Kim, Hoi-Jun Yoo",
+    "venue": "IEEE TBioCAS",
+    "year": 2015,
+    "topic": "Brain Monitoring",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "A Wearable EEG-HEG-HRV Multimodal System with Real-Time tES Monitoring for Mental Health Management",
+    "authors": "Unsoo Ha, Yongsu Lee, Hyunki Kim, Taehwan Roh, Joonsung Bae, Changhyeon Kim, Hoi-Jun Yoo",
+    "venue": "IEEE ISSCC",
+    "year": 2015,
+    "topic": "Brain Monitoring",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "A 2.14 mW EEG Neuro-Feedback Processor with Transcranial Electrical Stimulation for Mental-Health Management",
+    "authors": "Taehwan Roh, Kiseok Song, Hyunwoo Cho, Dongjoo Shin, Unsoo Ha, Kwonjoon Lee, Hoi-Jun Yoo",
+    "venue": "IEEE ISSCC",
+    "year": 2014,
+    "topic": "Brain Monitoring",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "An Impedance and Multi-Wavelength Near-Infrared Spectroscopy IC for Non-Invasive Blood Glucose Estimation",
+    "authors": "Kiseok Song, Unsoo Ha, Seongwook Park, Joonsung Bae, Hoi-Jun Yoo",
+    "venue": "IEEE JSSC",
+    "year": 2015,
+    "topic": "Glucose Monitoring",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "An Impedance and Multi-Wavelength Near-Infrared Spectroscopy IC for Non-Invasive Blood Glucose Estimation",
+    "authors": "Kiseok Song, Unsoo Ha, Seongwook Park, Joonsung Bae, Hoi-Jun Yoo",
+    "venue": "IEEE SoVC",
+    "year": 2014,
+    "topic": "Glucose Monitoring",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "A 4.9m\u03a9-Sensitivity Mobile Electrical Impedance Tomography IC for Early Breast-Cancer Detection System",
+    "authors": "Sunjoo Hong, Kwonjoon Lee, Unsoo Ha, Hyunki Kim, Yongsu Lee, Youchang Kim, Hoi-Jun Yoo",
+    "venue": "IEEE JSSC",
+    "year": 2014,
+    "topic": "Impedance Tomography",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "A 4.9m\u03a9-Sensitivity Mobile Electrical Impedance Tomography IC for Early Breast-Cancer Detection System",
+    "authors": "Sunjoo Hong, Kwonjoon Lee, Unsoo Ha, Hyunki Kim, Yongsu Lee, Youchang Kim, Hoi-Jun Yoo",
+    "venue": "IEEE ISSCC",
+    "year": 2014,
+    "topic": "Impedance Tomography",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "An 87mA\u00b7min Iontophoresis Controller IC With Dual-Mode Impedance Sensor for Patch-Type Transdermal Drug Delivery System",
+    "authors": "Kiseok Song, Unsoo Ha, Jaehyuk Lee, Kyeongryeol Bong, Hoi-Jun Yoo",
+    "venue": "IEEE JSSC",
+    "year": 2013,
+    "topic": "Electrical Stimulation",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "An 87mA\u00b7min Iontophoresis Controller IC with Dual-Mode Impedance Sensor for Patch-Type Transdermal Drug Delivery System",
+    "authors": "Kiseok Song, Unsoo Ha, Jaehyuk Lee, Kyeongryeol Bong, Hoi-Jun Yoo",
+    "venue": "IEEE ISSCC",
+    "year": 2013,
+    "topic": "Electrical Stimulation",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "A Sub-10 nA DC-Balanced Adaptive Stimulator IC With Multi-Modal Sensor for Compact Electro-Acupuncture Stimulation",
+    "authors": "Kiseok Song, Hyungwoo Lee, Sunjoo Hong, Hyunwoo Cho, Unsoo Ha, Hoi-Jun Yoo",
+    "venue": "IEEE TBioCAS",
+    "year": 2015,
+    "topic": "Electrical Stimulation",
+    "links": {
+      "paper": "#"
+    }
+  },
+  {
+    "title": "1.2 Gb/s 3.9 pJ/b Mono-Phase Pulse-Modulation Inductive-Coupling Transceiver for mm-Range Board-to-Board Communication",
+    "authors": "Hyunwoo Cho, Unsoo Ha, Taehwan Roh, Dongchurl Kim, Jeahyuck Lee, Yunje Oh, Hoi-Jun Yoo",
+    "venue": "IEEE ISSCC",
+    "year": 2013,
+    "topic": "Inductive Coupling",
+    "links": {
+      "paper": "#"
+    }
+  }
+]

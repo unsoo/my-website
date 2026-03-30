@@ -1,0 +1,16 @@
+# Python venv
+website/
+
+# MHTML source files
+*.mhtml
+
+# macOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Claude plans
+.claude/
